@@ -1,0 +1,39 @@
+.story-panel {
+  flex: 1;
+  overflow-y: auto;
+  padding: 24px 32px;
+  cursor: default;
+}
+
+.story-content {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.story-text p {
+  margin-bottom: 14px;
+  line-height: 1.7;
+  font-size: 1.05rem;
+  color: var(--text-primary);
+  animation: fadeIn 0.3s ease-out;
+}
+
+.cursor {
+  color: var(--gold);
+  animation: pulse 0.8s infinite;
+}
+
+.story-loading {
+  text-align: center;
+  padding: 60px 0;
+  color: var(--text-secondary);
+  font-size: 1.1rem;
+  font-style: italic;
+}
+
+.skip-hint {
+  text-align: center;
+  color: var(--text-dim);
+  font-size: 0.75rem;
+  margin-top: 10px;
+}

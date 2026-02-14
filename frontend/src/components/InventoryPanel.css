@@ -1,0 +1,91 @@
+.inventory-panel {
+  padding: 4px 0;
+}
+
+.inventory-title {
+  color: var(--gold);
+  font-size: 1rem;
+  margin-bottom: 12px;
+}
+
+.inv-section {
+  margin-bottom: 16px;
+}
+
+.inv-section h4 {
+  font-size: 0.7rem;
+  color: var(--text-dim);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: 8px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid var(--border);
+}
+
+.inv-item {
+  background: var(--bg-primary);
+  border-radius: 4px;
+  padding: 8px 10px;
+  margin-bottom: 6px;
+}
+
+.inv-item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.inv-item-name {
+  font-family: 'Cinzel', serif;
+  font-size: 0.85rem;
+}
+
+.equipped-badge {
+  font-size: 0.6rem;
+  padding: 1px 5px;
+  border: 1px solid var(--gold-dim);
+  color: var(--gold);
+  border-radius: 3px;
+}
+
+.quantity-badge {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+}
+
+.inv-item-type {
+  font-size: 0.7rem;
+  color: var(--text-dim);
+  text-transform: capitalize;
+  margin: 2px 0;
+}
+
+.inv-item-desc {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  font-style: italic;
+}
+
+.inv-item-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-top: 4px;
+}
+
+.stat-tag {
+  font-size: 0.65rem;
+  padding: 1px 6px;
+  background: var(--bg-panel);
+  border-radius: 3px;
+  color: var(--green);
+  text-transform: capitalize;
+}
+
+.inv-empty {
+  color: var(--text-dim);
+  font-size: 0.85rem;
+  font-style: italic;
+  text-align: center;
+  padding: 20px 0;
+}

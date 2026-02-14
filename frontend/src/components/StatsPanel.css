@@ -1,0 +1,110 @@
+.stats-panel {
+  padding: 4px 0;
+}
+
+.player-name {
+  color: var(--gold);
+  font-size: 1.2rem;
+  margin-bottom: 2px;
+}
+
+.player-subtitle {
+  color: var(--text-secondary);
+  font-size: 0.8rem;
+  text-transform: capitalize;
+  margin-bottom: 16px;
+}
+
+.stat-bar-group {
+  margin-bottom: 8px;
+}
+
+.stat-bar-label {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  margin-bottom: 2px;
+}
+
+.core-info {
+  margin: 12px 0 4px;
+  text-align: center;
+}
+
+.core-badge {
+  font-family: 'Cinzel', serif;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.element-info {
+  text-align: center;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  text-transform: capitalize;
+  margin-bottom: 12px;
+}
+
+.stat-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.stat-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 4px 8px;
+  background: var(--bg-primary);
+  border-radius: 3px;
+  font-size: 0.8rem;
+}
+
+.stat-label { color: var(--text-dim); }
+.stat-value { color: var(--text-primary); font-weight: 600; }
+
+.gold-display {
+  font-size: 0.85rem;
+  color: var(--gold);
+  margin-bottom: 4px;
+}
+
+.location-display {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  margin-bottom: 16px;
+}
+
+.abilities-section {
+  border-top: 1px solid var(--border);
+  padding-top: 10px;
+}
+
+.abilities-section h4 {
+  font-size: 0.8rem;
+  color: var(--text-dim);
+  margin-bottom: 6px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.ability-item {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.8rem;
+  padding: 3px 0;
+  color: var(--text-secondary);
+}
+
+.ability-name {
+  color: var(--text-primary);
+}
+
+.ability-cost {
+  color: var(--blue);
+  font-size: 0.75rem;
+}

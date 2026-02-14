@@ -1,0 +1,91 @@
+.combat-view {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 20px 24px;
+  max-width: 700px;
+  margin: 0 auto;
+  width: 100%;
+  overflow-y: auto;
+}
+
+.combat-enemy {
+  text-align: center;
+  border-color: #4a1010;
+}
+
+.enemy-name {
+  color: var(--red);
+  font-size: 1.3rem;
+}
+
+.enemy-level {
+  color: var(--text-dim);
+  font-size: 0.8rem;
+  margin-bottom: 8px;
+}
+
+.combat-player {
+  border-color: var(--border-glow);
+}
+
+.combat-player h4 {
+  color: var(--gold);
+  font-size: 0.9rem;
+  margin-bottom: 8px;
+}
+
+.combat-player-bars {
+  display: flex;
+  gap: 16px;
+}
+
+.combat-player-bars > div {
+  flex: 1;
+}
+
+.combat-log {
+  flex: 1;
+  min-height: 100px;
+  overflow-y: auto;
+  font-size: 0.9rem;
+}
+
+.log-entry {
+  padding: 4px 0;
+  border-bottom: 1px solid var(--bg-primary);
+  animation: fadeIn 0.3s;
+}
+
+.log-player { color: var(--green); }
+.log-enemy { color: var(--red); }
+.log-system { color: var(--gold); font-style: italic; }
+
+.combat-result {
+  text-align: center;
+  padding: 20px;
+}
+
+.result-victory { color: var(--gold); }
+.result-fled { color: var(--text-secondary); }
+.result-defeat { color: var(--red); }
+
+.level-up {
+  color: var(--gold);
+  font-weight: 600;
+  animation: glow 1s ease-in-out infinite;
+}
+
+.combat-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+  padding: 12px 0;
+}
+
+.combat-actions .btn {
+  font-size: 0.85rem;
+  padding: 8px 14px;
+}

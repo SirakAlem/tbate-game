@@ -1,0 +1,129 @@
+.main-menu {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.menu-bg {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at center, #1a1a3e 0%, #0a0a12 70%);
+  z-index: 0;
+}
+
+.menu-bg::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 300px;
+  height: 300px;
+  transform: translate(-50%, -60%);
+  background: radial-gradient(circle, rgba(212,168,67,0.08) 0%, transparent 70%);
+  border-radius: 50%;
+  animation: pulse 4s ease-in-out infinite;
+}
+
+.menu-content {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  padding: 40px 20px;
+  max-width: 500px;
+  width: 100%;
+}
+
+.game-title {
+  font-size: 2.5rem;
+  color: var(--gold);
+  margin-bottom: 8px;
+  text-shadow: 0 0 30px rgba(212,168,67,0.3);
+  line-height: 1.2;
+}
+
+.game-subtitle {
+  color: var(--text-secondary);
+  font-size: 1.1rem;
+  font-style: italic;
+  margin-bottom: 40px;
+}
+
+.save-slots {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.save-slot {
+  background: var(--bg-panel);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 16px 20px;
+  cursor: pointer;
+  transition: all 0.2s;
+  text-align: left;
+}
+
+.save-slot:hover {
+  border-color: var(--border-glow);
+  box-shadow: 0 0 15px rgba(74,74,138,0.2);
+  transform: translateY(-1px);
+}
+
+.save-slot.empty {
+  text-align: center;
+  opacity: 0.6;
+}
+
+.save-slot.empty:hover {
+  opacity: 1;
+}
+
+.slot-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.slot-label {
+  color: var(--text-dim);
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.slot-delete {
+  padding: 2px 8px;
+  font-size: 11px;
+}
+
+.slot-name {
+  color: var(--gold);
+  font-size: 1.2rem;
+  margin-bottom: 6px;
+}
+
+.slot-info {
+  display: flex;
+  gap: 16px;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.slot-detail {
+  font-size: 0.8rem;
+  color: var(--text-dim);
+  margin-top: 4px;
+  text-transform: capitalize;
+}
+
+.slot-empty-text {
+  font-family: 'Cinzel', serif;
+  color: var(--text-secondary);
+  font-size: 1rem;
+  padding: 10px 0;
+}

@@ -1,0 +1,12 @@
+{
+  "name": "tbate-game",
+  "version": "1.0.0",
+  "description": "TBATE-inspired Text Adventure RPG powered by Claude AI",
+  "scripts": {
+    "install:all": "cd backend && npm install && cd ../frontend && npm install",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "build": "cd frontend && npm run build && xcopy /E /Y dist ..\\backend\\public\\",
+    "start": "cd backend && npm start"
+  }
+}
